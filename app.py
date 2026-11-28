@@ -1,7 +1,7 @@
 import streamlit as st
 import streamlit.components.v1 as components
 
-st.set_page_config(page_title="iuChangahihii:3", page_icon="🌸", layout="wide")
+st.set_page_config(page_title="hihii:3", page_icon="🌸", layout="wide")
 st.markdown("""
 <style>
 .stApp { background: linear-gradient(135deg, #ffe0ef 0%, #ffc1dc 55%, #fff0f7 100%); }
@@ -9,7 +9,7 @@ st.markdown("""
 h1, p { color: #b83270; }
 </style>
 """, unsafe_allow_html=True)
-st.title("🌸 iuChangahihii:3")
+st.title("ahihii:3")
 st.caption("Hiệu ứng tự chạy khi mở link. Có nút Dừng nếu muốn dừng lại.")
 
 html = r"""
